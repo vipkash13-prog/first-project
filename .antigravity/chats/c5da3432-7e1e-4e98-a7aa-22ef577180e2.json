@@ -40,6 +40,18 @@
       "created_at": "2026-12-14T12:45:48.200Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "6a927824-94cc-4b58-b455-d7ed0f54b575",
+      "role": "agent",
+      "content": "نعم، أرسل الرابط واذكر التعديلات التي تريدها. ما دام الرابط عاماً ويمكن الوصول إليه سأتحقق منه وأخبرك بما يمكننا تنفيذه.",
+      "status": "completed",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "9e8a071c-d9d6-4c96-a0cc-915d952c9c3c",
+      "created_at": "2026-12-14T12:46:08.267Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
